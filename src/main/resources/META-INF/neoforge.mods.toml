@@ -1,0 +1,44 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "${mod_name}"
+authors = "Oskar"
+description = '''
+Rozszerza Item Restrictions 9.0.0 o egzekwowanie restrykcji use_item
+dla pancerza umieszczanego bezpośrednio w slotach ekwipunku.
+'''
+
+[[mixins]]
+config = "jobsarmorrestrictions.mixins.json"
+
+[[dependencies."${mod_id}"]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neoforge_version},)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies."${mod_id}"]]
+modId = "minecraft"
+type = "required"
+versionRange = "[${minecraft_version}]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies."${mod_id}"]]
+modId = "itemrestrictions"
+type = "required"
+versionRange = "[9.0.0,10.0.0)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies."${mod_id}"]]
+modId = "arc"
+type = "required"
+versionRange = "[9.0.0,10.0.0)"
+ordering = "AFTER"
+side = "BOTH"

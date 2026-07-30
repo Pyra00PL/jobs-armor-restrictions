@@ -1,0 +1,9 @@
+.gradle/
+build/
+run/
+libs/*.jar
+.idea/
+*.iml
+out/
+.DS_Store
+Thumbs.db
